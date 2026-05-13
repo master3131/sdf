@@ -1,0 +1,7 @@
+[build]
+  publish = "."
+
+[[plugins]]
+  package = "netlify-plugin-html-validate"
+  [plugins.inputs]
+    path = "."
